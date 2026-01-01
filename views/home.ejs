@@ -318,7 +318,7 @@
     const msg = inputPesan.value;
     if(!msg) return;
     chatBox.innerHTML += `<div class="mb-2"><b style="color:#fbbf24">USER:</b> ${msg}</div>`;
-    socket.emit("pesan_user", { id_pengguna: "<%= pengguna ? pengguna.id : 'guest' %>", pesan: msg });
+    socket.emit("pesan_user", { id_pengguna: "<%= pengguna ? pengguna.id : '' %>", pesan: msg });
     inputPesan.value = "";
     chatBox.scrollTop = chatBox.scrollHeight;
   };
